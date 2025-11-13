@@ -1,0 +1,28 @@
+{
+    "face_auth": {
+        "model": "Facenet",
+        "detector_backend": "opencv",
+        "threshold": 0.6,
+        "enforce_detection": true
+    },
+    "voice_auth": {
+        "sample_rate": 16000,
+        "threshold": 0.7,
+        "min_duration": 2
+    },
+    "gesture_control": {
+        "min_detection_confidence": 0.7,
+        "min_tracking_confidence": 0.5,
+        "smoothing_factor": 0.5
+    },
+    "voice_commands": {
+        "language": "en-US",
+        "timeout": 5,
+        "phrase_time_limit": 5
+    },
+    "system": {
+        "screenshot_dir": "screenshots",
+        "data_dir": "data",
+        "log_level": "INFO"
+    }
+}

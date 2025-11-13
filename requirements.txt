@@ -1,0 +1,32 @@
+# Core Dependencies
+opencv-python==4.8.1.78
+numpy==1.24.3
+pillow==10.0.0
+
+# Machine Learning & Computer Vision
+mediapipe==0.10.3
+deepface==0.0.79
+tensorflow==2.13.0
+tf-keras==2.13.0
+
+# Audio Processing
+sounddevice==0.4.6
+soundfile==0.12.1
+librosa==0.10.1
+scipy==1.11.2
+
+# Speech Recognition
+SpeechRecognition==3.10.0
+pyttsx3==2.90
+pyaudio==0.2.13
+
+# System Control
+pyautogui==0.9.54
+pycaw==20230407
+
+# GUI
+tk==0.1.0
+
+# Utilities
+python-dotenv==1.0.0
+colorama==0.4.6
